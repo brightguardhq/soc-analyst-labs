@@ -1,4 +1,4 @@
-# Practical 3 (Variant): Detecting a Port Scan
+# Practical 4 (Variant): Detecting a Port Scan
 
 ## Objective
 Turn on firewall logging on a monitored endpoint, simulate a port scan with Nmap, and build a custom Wazuh rule to detect and flag the scan as a security event — since port scans aren't logged by any system out of the box.
